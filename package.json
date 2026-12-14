@@ -28,10 +28,10 @@
   },
   "homepage": "https://github.com/breautek/serializer#readme",
   "devDependencies": {
-    "@types/jest": "29.5.12",
-    "jest": "29.7.0",
-    "ts-jest": "29.1.4",
+    "@types/jest": "30.0.0",
+    "jest": "30.5.2",
+    "ts-jest": "29.4.15",
     "ts-node": "10.9.2",
-    "typescript": "5.4.5"
+    "typescript": "5.9.3"
   }
 }
